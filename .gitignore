@@ -3,6 +3,8 @@ node_modules/
 .venv/
 venv/
 __pycache__/
+*.py[cod]
+*$py.class
 target/
 vendor/
 .gradle/
@@ -10,5 +12,22 @@ DerivedData/
 .next/cache/
 .turbo/
 .cache/
+.pytest_cache/
+.ipynb_checkpoints/
+*-checkpoint.ipynb
 .DS_Store
+Thumbs.db
+desktop.ini
 *.log
+
+# Kaggle dataset (download separately and place in data/creditcard.csv)
+data/creditcard.csv
+*.csv
+
+# Saved binary model artifacts
+models/saved_models/*.joblib
+models/saved_models/*.pkl
+
+# IDE
+.vscode/
+.idea/
